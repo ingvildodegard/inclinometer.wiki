@@ -9,4 +9,7 @@ Welcome to the inclinometer wiki!
 * [logging](https://devcenter.heroku.com/articles/logging)
 * heroku logs --tail
 * sett konfig variable: heroku config:set TIMES=5
+* se på env variable: heroku config
 
+Har ikke gjort: 
+* Kjørt lokalt med foreman

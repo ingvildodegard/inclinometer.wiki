@@ -14,9 +14,15 @@ Welcome to the inclinometer wiki!
 * postgres - port 5432
 * koble til database: heroku pg:psql
 * create table test_table(id integer, name text);
-*  insert into test_table values (1, 'hello database);
-*
+* insert into test_table values (1, 'hello database);
+* ssh-keygen -t rsa
+* npm init oppretter package.json
+* for å sjekk om alle avhengigheter er riktige kan du kjøre følgende: rm -rf node_modules; npm install --production, og deretter prøve å starte med foreman web start
+* Ikke sjekk node_modules inn i git
 
 Har ikke gjort: 
 * Kjørt lokalt med foreman
-* database: heroku pg:psql
+https://devcenter.heroku.com/articles/how-heroku-works
+Nyttig lesning: 
+* [https://devcenter.heroku.com/articles/node-best-practices#specify-a-start-script](https://devcenter.heroku.com/articles/node-best-practices#specify-a-start-script)
+* [https://devcenter.heroku.com/articles/how-heroku-works](https://devcenter.heroku.com/articles/how-heroku-works)

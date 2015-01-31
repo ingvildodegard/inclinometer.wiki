@@ -8,3 +8,5 @@ Welcome to the inclinometer wiki!
 * heroku open
 * [logging](https://devcenter.heroku.com/articles/logging)
 * heroku logs --tail
+* sett konfig variable: heroku config:set TIMES=5
+

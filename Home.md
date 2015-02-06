@@ -19,6 +19,7 @@ Welcome to the inclinometer wiki!
 * npm init oppretter package.json
 * for å sjekk om alle avhengigheter er riktige kan du kjøre følgende: rm -rf node_modules; npm install --production, og deretter prøve å starte med foreman web start
 * Ikke sjekk node_modules inn i git
+* [mongodb](mongodb)
 
 Har ikke gjort: 
 * Kjørt lokalt med foreman

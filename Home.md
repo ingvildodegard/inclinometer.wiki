@@ -5,6 +5,7 @@ Welcome to the inclinometer wiki!
 * heroku create
 * heroku apps:rename xxxx
 * Liste alle apper på heroku: heroku apps 
+* Slette appen appname: heroku apps:destroy --app appname
 * git push heroku master
 * heroku open
 * [logging](https://devcenter.heroku.com/articles/logging)

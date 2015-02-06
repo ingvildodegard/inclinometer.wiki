@@ -4,6 +4,7 @@ Welcome to the inclinometer wiki!
 * ingvild.odegard@lyse.net
 * heroku create
 * heroku apps:rename xxxx
+* Liste alle apper på heroku: heroku apps 
 * git push heroku master
 * heroku open
 * [logging](https://devcenter.heroku.com/articles/logging)
